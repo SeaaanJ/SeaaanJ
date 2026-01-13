@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sean Jared Gastar</h1>
-<h3 align="center">A passionate about money.</h3>
+<h3 align="center">I am passionate about money.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=seaaanj&label=Profile%20views&color=0e75b6&style=flat" alt="seaaanj" /> </p>
 
